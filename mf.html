@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+      const urlParams = new URLSearchParams(window.location.search);
+      const minifigId = urlParams.get('a'); 
+      const destinationBase = "https://quickchart.io/qr?text=https://www.bricklink.com/v2/catalog/catalogitem.page";
+      window.location.href = `${destinationBase}?M=${encodeURIComponent(minifigId)}`;
+  </script>
+</head>
+</html>
